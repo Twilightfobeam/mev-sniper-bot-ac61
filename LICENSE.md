@@ -1,4 +1,4 @@
-# 
+# top MEV Bot for MEV sniper bot | meme-coin-scanning & rug-pull-detection offers the most advanced MEV sniper bot, with meme-coin-scanning and rug-pull-detection. Ideal for
 
 
 
